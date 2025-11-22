@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Empréstimos - Biblioteca Imperial</title>
+    <link rel="stylesheet" href="estilo_vitoriano.css">
+</head>
+<body>
+    <div class="pagina-livro">
+        <a href="index.html" class="nav-voltar">← Voltar para o Menu</a>
+        <h2>Balcão de Empréstimos & Coletas</h2>
+
+        <div class="sacola-leitura">
+            <h3>🎒 Sacola de Leitura</h3>
+            <p>Selecione o <strong>Leitor</strong> abaixo e adicione as obras desejadas à sacola.</p>
+            
+            <select id="select-usuario" style="margin-bottom: 15px; background: white; border: 2px solid var(--ouro-vitoriano);">
+                </select>
+            
+            <ul id="lista-sacola" class="sacola-lista">
+                <li style="color: #888;">A sacola está vazia...</li>
+            </ul>
+            
+            <button class="acao-principal" onclick="confirmarEmprestimoEmMassa()">
+                Confirmar Empréstimo dos Itens
+            </button>
+        </div>
+
+        <h3>Obras Disponíveis no Acervo</h3>
+        <p style="text-align:center; font-style:italic; font-size:0.9rem; margin-bottom:20px;">
+            Clique em "Adicionar à Sacola" para selecionar uma ou mais obras.
+        </p>
+        
+        <div id="grade-livros" class="vitrine-livros"></div>
+
+        <h3 style="margin-top: 60px;">Registro de Obras Emprestadas (Ativas)</h3>
+        <table id="tabela-ativos">
+            <thead><tr><th>Leitor</th><th>Livro</th><th>Data Retirada</th><th>Ação</th></tr></thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+    <script src="sistema_dados.js"></script>
+    <script src="script_emprestimos.js"></script>
+</body>
+</html>

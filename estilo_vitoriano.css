@@ -1,0 +1,232 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400;1,400&display=swap');
+
+:root {
+    --papel-creme: #f3e5ab;
+    --papel-branco: #fdfbf7;
+    --madeira-escura: #3e2723;
+    --ouro-vitoriano: #b8860b;
+    --tinta-preta: #1a1a1a;
+    --verde-musgo: #2e4a3d;
+    --vermelho-lacre: #800000;
+}
+
+body {
+    background-color: var(--madeira-escura);
+    color: var(--tinta-preta);
+    font-family: 'Lora', serif;
+    margin: 0;
+    padding: 20px;
+    background-image: url("https://www.transparenttextures.com/patterns/wood-pattern.png");
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+
+.logo {
+    width: 200px;
+    height: auto;
+    display: block;
+    margin: 0 auto 12px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+@media (max-width: 480px) {
+    .logo { width: 88px; margin-bottom: 8px; }
+}
+
+
+.pagina-livro {
+    background-color: var(--papel-branco);
+    width: 100%;
+    max-width: 1100px;
+    padding: 40px;
+    border-radius: 4px;
+    box-shadow: 
+        0 0 0 5px var(--madeira-escura),
+        0 0 0 7px var(--ouro-vitoriano),
+        10px 10px 30px rgba(0,0,0,0.5);
+    position: relative;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--madeira-escura);
+    text-align: center;
+    border-bottom: 2px solid var(--ouro-vitoriano);
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+}
+
+.menu-botoes {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.btn-menu {
+    background-color: var(--verde-musgo);
+    color: var(--papel-creme);
+    text-decoration: none;
+    padding: 12px 25px;
+    border: 1px solid var(--ouro-vitoriano);
+    font-family: 'Playfair Display', serif;
+    transition: transform 0.2s;
+}
+
+.btn-menu:hover {
+    transform: translateY(-2px);
+    background-color: #1e3329;
+}
+
+.nav-voltar {
+    text-decoration: none;
+    color: var(--madeira-escura);
+    font-style: italic;
+    font-weight: bold;
+}
+
+.form-linha {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+input, select {
+    padding: 12px;
+    border: 1px solid #cbbfa8;
+    background-color: #fffcf5;
+    font-family: 'Lora', serif;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+button.acao-principal {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--madeira-escura);
+    color: var(--ouro-vitoriano);
+    border: none;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button.acao-principal:hover { background-color: #2a1a15; }
+
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th { background-color: #f0eadd; color: var(--madeira-escura); padding: 10px; text-align: left; border-bottom: 2px solid var(--ouro-vitoriano); }
+td { padding: 10px; border-bottom: 1px solid #e0dacc; vertical-align: middle; }
+
+.capa-miniatura {
+    width: 40px;
+    height: 60px;
+    object-fit: cover;
+    border: 1px solid var(--ouro-vitoriano);
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+.sacola-leitura {
+    background-color: #fff8dc;
+    border: 2px dashed var(--madeira-escura);
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+}
+
+.sacola-lista {
+    list-style: circle;
+    padding-left: 20px;
+}
+
+.sacola-lista li {
+    margin-bottom: 8px;
+    font-style: italic;
+}
+
+.btn-pequeno {
+    background: none;
+    border: 1px solid var(--vermelho-lacre);
+    color: var(--vermelho-lacre);
+    cursor: pointer;
+    font-size: 0.8rem;
+    padding: 3px 8px;
+}
+.btn-pequeno:hover { background: var(--vermelho-lacre); color: white; }
+
+.vitrine-livros {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 25px;
+    padding: 10px 0;
+}
+
+.card-livro {
+    background-color: #fffbf0;
+    border: 1px solid #e0dacc;
+    border-radius: 6px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: 3px 3px 8px rgba(0,0,0,0.08);
+    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+
+.card-livro:hover {
+    transform: translateY(-5px);
+    box-shadow: 6px 6px 15px rgba(0,0,0,0.15);
+    border-color: var(--ouro-vitoriano);
+}
+
+.capa-vitrine {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border: 1px solid #ccc;
+    margin-bottom: 12px;
+    border-radius: 3px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+}
+
+.titulo-livro-card {
+    font-family: 'Playfair Display', serif;
+    font-weight: bold;
+    color: var(--madeira-escura);
+    margin-bottom: 5px;
+    font-size: 1rem;
+    line-height: 1.2;
+    min-height: 2.4em;
+}
+
+.autor-livro-card {
+    font-size: 0.85rem;
+    color: #666;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.btn-adicionar-card {
+    background-color: var(--verde-musgo);
+    color: var(--papel-creme);
+    border: none;
+    padding: 10px;
+    width: 100%;
+    cursor: pointer;
+    font-family: 'Lora', serif;
+    border-radius: 3px;
+    margin-top: auto;
+    transition: background-color 0.2s;
+}
+
+.btn-adicionar-card:hover {
+    background-color: #1e3329;
+}

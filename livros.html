@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Acervo</title>
+    <link rel="stylesheet" href="estilo_vitoriano.css">
+</head>
+<body>
+    <div class="pagina-livro">
+        <a href="index.html" class="nav-voltar">← Voltar</a>
+        <h2>Catálogo Geral de Obras</h2>
+
+        <div class="form-linha">
+            <input type="text" id="titulo" placeholder="Título da Obra">
+            <input type="text" id="autor" placeholder="Autor(a)">
+        </div>
+        <input type="url" id="capa" placeholder="Link da Imagem da Capa (http://...)">
+        
+        <button class="acao-principal" onclick="adicionarLivro()">Catalogar Obra</button>
+
+        <h3>Estante</h3>
+        <table id="tabela-livros">
+            <thead><tr><th>Obra</th><th>Autor</th><th>Status</th><th>Ação</th></tr></thead>
+            <tbody></tbody>
+        </table>
+    </div>
+    <script src="sistema_dados.js"></script>
+    <script src="script_livros.js"></script>
+</body>
+</html>
